@@ -10,6 +10,9 @@
     card.dataset.id = produto.id;
     card.dataset.categoria = produto.categoria;
 
+
+
+
     const img = document.createElement("img");
     img.className = "item_img";
     img.src = produto.imagem;
@@ -87,6 +90,11 @@
         secao.style.display = itens.length === 0 ? "none" : "";
       }
     });
+    const contador = document.getElementById("contador-produtos");
+
+if (contador) {
+  contador.textContent = filtrados.length + " produtos encontrados";
+}
 
     const mensagem = document.getElementById("produtos-sem-resultado");
     if (mensagem) {
@@ -120,4 +128,6 @@
   document.addEventListener("DOMContentLoaded", function () {
     atualizarCatalogo();
   });
+
+
 })();

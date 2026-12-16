@@ -12,6 +12,7 @@
       rel="stylesheet"
     />
   </head>
+  
   <body>
     <header>
       <div id="navbar"></div>
@@ -47,11 +48,21 @@
             aria-describedby="produtos-busca-ajuda"
           >
           <button type="button" id="btn-limpar-busca" class="btn-limpar-busca">Limpar</button>
-        </div>
-        <p id="produtos-busca-ajuda" class="produtos-busca__ajuda">A lista é atualizada conforme você digita.</p>
+        </div class="produtos-busca__rodape">
+        <p id="produtos-busca-ajuda" class="produtos-busca__ajuda">
+        A lista é atualizada conforme você digita.
+        </p>
+
+        <p id="contador-produtos" class="contador-produtos">
+        Carregando produtos...
+        </p>
+       
+
       </div>
 
       <p id="produtos-sem-resultado" class="produtos-sem-resultado" role="status" aria-live="polite" hidden></p>
+      
+
 
       <div class="produtos-categoria" data-secao-categoria="tradicionais">
         <div class="produtos-section-header">
@@ -67,6 +78,7 @@
 
         <div class="produtos-lista" data-lista-categoria="tradicionais" aria-label="Lista de biscoitos tradicionais"></div>
       </div>
+      
 
       <div class="produtos-categoria" data-secao-categoria="especiais">
         <div class="produtos-section-header">
@@ -79,6 +91,7 @@
             Receitas únicas para todos os momentos.
           </p>
         </div>
+      
 
         <div class="produtos-lista" data-lista-categoria="especiais" aria-label="Lista de biscoitos especiais"></div>
       </div>

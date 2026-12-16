@@ -354,6 +354,26 @@
     display: none !important;
 }
 
+.produtos-busca__rodape {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: calc(100% - 102px);
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.produtos-busca__rodape p {
+    margin: 0;
+}
+
+.contador-produtos {
+    color: var(--cor-texto-suave);
+    font-size: 0.85rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
 @media (max-width: 640px) {
     .produtos-busca__controles {
         flex-direction: column;
