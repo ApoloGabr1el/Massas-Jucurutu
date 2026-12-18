@@ -1,3 +1,9 @@
+# ALUNOS
+## Apolo Gabriel Araújo Costa
+## André Rian Dutra de Medeiros
+## Victor Gabriel Linhares Araújo
+
+
 # Massas-Jucurutu
 
 ## Informações do Projeto
